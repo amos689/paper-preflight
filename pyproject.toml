@@ -9,7 +9,7 @@ description = "Pre-submission integrity gate for LaTeX papers: every reference v
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
-authors = [{ name = "paper-preflight contributors" }]
+authors = [{ name = "Fanglei Liu" }]
 keywords = [
     "latex", "bibtex", "citations", "references", "hallucinated-citations",
     "academic-writing", "research-integrity", "agent-skills", "mcp",
