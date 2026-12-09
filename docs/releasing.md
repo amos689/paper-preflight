@@ -54,3 +54,9 @@ twice, so a broken upload is fixed with a new patch version.
 
 On PyPI the README's relative links point to GitHub (`hatch-fancy-pypi-readme` rewrites them
 at build time).
+
+## Zenodo archive
+
+Publishing a GitHub Release archives its source commit as a new version of [the existing DOI series](https://doi.org/10.5281/zenodo.24868881). Keep Zenodo’s native GitHub integration disabled for this repository. The workflow uses the repository secret `ZENODO_TOKEN` and the Actions variable `ZENODO_ARCHIVE_ENABLED=true`.
+
+Run **Zenodo release archive** manually to check the account and series without publishing. If an archive job is interrupted, rerun the original release job. It checks published versions and resumes a matching draft. An unrelated open draft must be reviewed in Zenodo before retrying.

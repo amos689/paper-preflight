@@ -1,0 +1,38 @@
+name: Zenodo release archive
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: zenodo-archive
+  queue: max
+
+jobs:
+  archive:
+    if: github.repository_id == '1402622395' && (github.event_name == 'workflow_dispatch' || vars.ZENODO_ARCHIVE_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Test duplicate delivery and interrupted uploads
+        run: python3 -m unittest discover -b -s .github/scripts
+      - name: Download the published commit as a source ZIP
+        if: github.event_name == 'release'
+        run: |
+          curl --fail --show-error --silent --retry 3 --proto '=https' \
+            "https://codeload.github.com/$GITHUB_REPOSITORY/zip/$GITHUB_SHA" \
+            --output "$RUNNER_TEMP/zenodo-source.zip"
+      - name: Verify the existing series or archive the published release
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          ZENODO_CONCEPT_ID: '24868881'
+          ZENODO_RECORD_ID: '24868882'
+        run: python3 .github/scripts/zenodo_archive.py
