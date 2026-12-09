@@ -8,15 +8,23 @@ import time
 from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import quote
+from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from zipfile import ZipFile
 
 
-class NoRedirect(HTTPRedirectHandler):
-    """Never forward the bearer token to a redirect destination."""
+class ZenodoRedirect(HTTPRedirectHandler):
+    """The latest-version URL redirects to the canonical record."""
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
+        target = urlsplit(urljoin(req.full_url, newurl))
+        if (
+            req.get_method() == "GET"
+            and target.scheme == "https"
+            and target.netloc == "zenodo.org"
+            and target.path.startswith("/api/")
+        ):
+            return super().redirect_request(req, fp, code, msg, headers, target.geturl())
         return None
 
 
@@ -34,7 +42,7 @@ def request(method, path, data=None):
         headers["Content-Type"] = "application/json"
         data = json.dumps(data).encode()
     req = Request("https://zenodo.org/api" + path, data=data, headers=headers, method=method)
-    with build_opener(NoRedirect).open(req, timeout=180) as response:
+    with build_opener(ZenodoRedirect).open(req, timeout=180) as response:
         body = response.read()
         return json.loads(body) if body else {}
 
