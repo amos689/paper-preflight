@@ -23,7 +23,7 @@ and an unanswered lookup is reported as "cannot determine", never as "not found"
 **Privacy:** your files are deleted after the check. Only the references' metadata (titles,
 authors, identifiers) is sent to the scholarly sources above. This demo checks up to
 {MAX_ENTRIES} references; for more, and for LaTeX projects on your own machine:
-`pip install paper-preflight` ([GitHub](https://github.com/amos689/paper-preflight)).
+`pip install paper-preflight` ([GitHub](https://github.com/Fanglei-Liu/paper-preflight)).
 
 在线检查论文的每条参考文献：不存在的文献、指向别的论文的标识符、错误的作者/标题/年份、已撤稿的
 论文、已正式发表的预印本。判定不用大模型；查不到时报"无法确定"，不报"不存在"。文件检查完即删除。

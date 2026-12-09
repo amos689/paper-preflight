@@ -45,9 +45,9 @@ dependencies = [
 paper-preflight = "paper_preflight.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/amos689/paper-preflight"
-Issues = "https://github.com/amos689/paper-preflight/issues"
-Changelog = "https://github.com/amos689/paper-preflight/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Fanglei-Liu/paper-preflight"
+Issues = "https://github.com/Fanglei-Liu/paper-preflight/issues"
+Changelog = "https://github.com/Fanglei-Liu/paper-preflight/blob/main/CHANGELOG.md"
 
 [[tool.uv.index]]
 url = "https://pypi.org/simple"
@@ -97,24 +97,24 @@ path = "README.md"
 # Images first: PyPI needs the file itself (raw), not GitHub's page for it (blob).
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '!\[([^\]]*)\]\((?!https?://)([^)\s]+)\)'
-replacement = '![\1](https://raw.githubusercontent.com/amos689/paper-preflight/main/\2)'
+replacement = '![\1](https://raw.githubusercontent.com/Fanglei-Liu/paper-preflight/main/\2)'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '\]\((?!https?://|#)([^)\s]+)\)'
-replacement = '](https://github.com/amos689/paper-preflight/blob/main/\1)'
+replacement = '](https://github.com/Fanglei-Liu/paper-preflight/blob/main/\1)'
 
 # The README's HTML header: images from the repository, links to GitHub (PyPI has no repo files).
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = '(src|srcset)="(?!https?://)([^"]+)"'
-replacement = '\1="https://raw.githubusercontent.com/amos689/paper-preflight/main/\2"'
+replacement = '\1="https://raw.githubusercontent.com/Fanglei-Liu/paper-preflight/main/\2"'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = 'href="#([^"]+)"'
-replacement = 'href="https://github.com/amos689/paper-preflight#\1"'
+replacement = 'href="https://github.com/Fanglei-Liu/paper-preflight#\1"'
 
 [[tool.hatch.metadata.hooks.fancy-pypi-readme.substitutions]]
 pattern = 'href="(?!https?://)([^"]+)"'
-replacement = 'href="https://github.com/amos689/paper-preflight/blob/main/\1"'
+replacement = 'href="https://github.com/Fanglei-Liu/paper-preflight/blob/main/\1"'
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/paper_preflight"]

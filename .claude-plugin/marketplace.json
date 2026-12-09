@@ -1,8 +1,8 @@
 {
   "name": "paper-preflight",
   "owner": {
-    "name": "amos689",
-    "url": "https://github.com/amos689"
+    "name": "Fanglei-Liu",
+    "url": "https://github.com/Fanglei-Liu"
   },
   "description": "paper-preflight: pre-submission reference checks for LaTeX papers.",
   "plugins": [

@@ -40,7 +40,7 @@ what to do.
    `% preflight: ignore[REF013] reason="Crossref has the online date"`. For a rule that does
    not suit the project, use [the settings](configuration.md#project-settings).
 4. **Report it.** False positives are the bugs we most want to hear about: open
-   [an issue](https://github.com/amos689/paper-preflight/issues/new/choose) with the "False
+   [an issue](https://github.com/Fanglei-Liu/paper-preflight/issues/new/choose) with the "False
    positive" template, the BibTeX entry and the finding. Most fixed false alarms started as one
    example.
 
@@ -81,7 +81,7 @@ what to do.
    `% preflight: ignore[REF013] reason="Crossref 记录的是在线日期"`。如果某条规则不适合整个项目，
    请使用[项目设置](configuration.md#project-settings)。
 4. **提交 issue。** 误报是我们最想知道的问题：请用 “False positive” 模板
-   [提交 issue](https://github.com/amos689/paper-preflight/issues/new/choose)，附上 BibTeX 条目和
+   [提交 issue](https://github.com/Fanglei-Liu/paper-preflight/issues/new/choose)，附上 BibTeX 条目和
    报告内容。大多数已修复的误报，都始于用户提供的一个例子。
 
 ### 这些不算误报

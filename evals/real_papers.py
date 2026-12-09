@@ -119,7 +119,7 @@ MIN_ENTRIES = 20
 API = "https://export.arxiv.org/api/query"
 EPRINT = "https://export.arxiv.org/e-print/"
 DELAY = 3.5  # arXiv asks for at most one request every three seconds
-HEADERS = {"User-Agent": "paper-preflight-eval (https://github.com/amos689/paper-preflight)"}
+HEADERS = {"User-Agent": "paper-preflight-eval (https://github.com/Fanglei-Liu/paper-preflight)"}
 ATOM = {"atom": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
 
 

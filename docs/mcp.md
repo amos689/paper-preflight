@@ -17,14 +17,14 @@ before calling a paper finished, fix what it proves wrong and never invent a ref
 [uv](https://docs.astral.sh/uv/) for `uvx`.
 
 ```bash
-claude plugin marketplace add amos689/paper-preflight
+claude plugin marketplace add Fanglei-Liu/paper-preflight
 ```
 
 ```bash
 claude plugin install paper-preflight@paper-preflight
 ```
 
-Inside Claude Code the same commands are `/plugin marketplace add amos689/paper-preflight` and
+Inside Claude Code the same commands are `/plugin marketplace add Fanglei-Liu/paper-preflight` and
 `/plugin install paper-preflight@paper-preflight`.
 
 ## Tools

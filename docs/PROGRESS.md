@@ -43,7 +43,7 @@
 ### W0 状态：完成
 
 - [x] 2026-10-03 用户决定：
-  - 不建组织，仓库放在个人账号下的私有仓库 https://github.com/amos689/paper-preflight
+  - 不建组织，仓库放在个人账号下的私有仓库 https://github.com/Fanglei-Liu/paper-preflight
   - 提交邮箱改用 noreply（只在本仓库设置）；用户已在本机执行 filter-branch，14 个历史提交全部改好
 - [x] CI 全绿：lint，以及 Linux 4 个 Python 版本、Windows 2 个、macOS 1 个
   - Action 按提交 SHA 锁定，因为 setup-uv 没有 v10 浮动标签

@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - id: refs
-        uses: amos689/paper-preflight@main  # pin a release tag once one is published
+        uses: Fanglei-Liu/paper-preflight@main  # pin a release tag once one is published
         env:  # optional, from repository secrets; values are never printed
           PAPER_PREFLIGHT_EMAIL: ${{ secrets.PAPER_PREFLIGHT_EMAIL }}
         with:

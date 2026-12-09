@@ -58,7 +58,7 @@ jobs:
       - uses: pypa/gh-action-pypi-publish@dc37677b2e1c63e2034f94d8a5b11f265b73ba33 # v1.14.2
 
   # The MCP Registry entry (server.json) points at the PyPI package, so it is published after it.
-  # GitHub's OIDC token proves the io.github.amos689/ namespace: no secret, no device code.
+  # GitHub's OIDC token proves the io.github.Fanglei-Liu/ namespace: no secret, no device code.
   mcp-registry:
     needs: publish
     runs-on: ubuntu-latest

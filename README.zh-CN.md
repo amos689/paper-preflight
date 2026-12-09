@@ -5,10 +5,10 @@
 **投稿前，把论文的每一条参考文献拿到真实学术数据库里核对一遍。<br>
 不靠大模型猜，不乱扣"伪造"的帽子。**
 
-[![CI](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml)
+[![CI](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![PyPI 版本](https://img.shields.io/pypi/v/paper-preflight?label=PyPI&color=2f6fb0)](https://pypi.org/project/paper-preflight/)
 [![MIT 许可证](docs/assets/badges/license.zh-CN.svg)](LICENSE)
-[![paper-preflight 在 Glama 上的 MCP 服务器评分](https://glama.ai/mcp/servers/amos689/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/amos689/paper-preflight)
+[![paper-preflight 在 Glama 上的 MCP 服务器评分](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight)
 
 [![Python 3.11 至 3.14](docs/assets/badges/python.zh-CN.svg)](pyproject.toml)
 [![输入：LaTeX、Word、Markdown 和 PDF](docs/assets/badges/input.zh-CN.svg)](#能读哪些稿件)
@@ -16,16 +16,16 @@
 [![判定不用大模型](docs/assets/badges/verdicts.zh-CN.svg)](#设计原则)
 [![只读的 MCP 工具](docs/assets/badges/mcp.zh-CN.svg)](docs/mcp.md)
 
-[![在 Windows、Linux 和 macOS 上测试](docs/assets/badges/platforms.zh-CN.svg)](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml)
+[![在 Windows、Linux 和 macOS 上测试](docs/assets/badges/platforms.zh-CN.svg)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![英文和简体中文](docs/assets/badges/languages.zh-CN.svg)](README.md)
 
 [English](README.md) · **简体中文** · [快速上手](#快速上手) ·
-[使用手册（英文）](docs/README.md) · [版本发布](https://github.com/amos689/paper-preflight/releases) ·
-[反馈问题](https://github.com/amos689/paper-preflight/issues/new/choose)
+[使用手册（英文）](docs/README.md) · [版本发布](https://github.com/Fanglei-Liu/paper-preflight/releases) ·
+[反馈问题](https://github.com/Fanglei-Liu/paper-preflight/issues/new/choose)
 
 </div>
 
-![paper-preflight 检查示例论文：未定义的引用键、指向另一篇论文的 DOI、所有数据源都查不到的文献、已撤稿论文和重复的条目键报为错误；已正式发表的预印本、指向同一作品的两个条目、错误的年份和带 LaTeX 转义的 DOI 报为警告](https://raw.githubusercontent.com/amos689/paper-preflight/main/docs/demo/demo.gif)
+![paper-preflight 检查示例论文：未定义的引用键、指向另一篇论文的 DOI、所有数据源都查不到的文献、已撤稿论文和重复的条目键报为错误；已正式发表的预印本、指向同一作品的两个条目、错误的年份和带 LaTeX 转义的 DOI 报为警告](https://raw.githubusercontent.com/Fanglei-Liu/paper-preflight/main/docs/demo/demo.gif)
 
 大模型会编造参考文献，复制来的 BibTeX 也常带着错误的年份、作者和失效的 DOI。paper-preflight 读取你的论文
 （LaTeX、Word、Markdown、Typst、PDF 或纯文本的参考文献列表），就每一条被引文献去问 Crossref、dblp、arXiv、
@@ -43,7 +43,7 @@ DataCite、PubMed 和 OpenAlex；配置了免费 key 的话还会问 Semantic Sc
 > **状态：1.0。** 在为这次发布专门留出的三周真实 arXiv 论文上，每百条参考文献 0.79 个误报，同时报出
 > 409 个真问题（见[准确度](#准确度如何)）。规则编号、JSON 报告、项目设置、命令和 Python API 在整个 1.x
 > 内保持兼容（[哪些是稳定的](docs/stability.md)，英文）。最希望收到的是误报反馈：请
-> [提交 issue](https://github.com/amos689/paper-preflight/issues)。
+> [提交 issue](https://github.com/Fanglei-Liu/paper-preflight/issues)。
 
 ## 快速上手
 
@@ -408,7 +408,7 @@ fail-on = "warning"                        # 同 --fail-on；命令行参数优�
 有证据证明错了的地方，绝不编造参考文献。
 
 ```bash
-claude plugin marketplace add amos689/paper-preflight
+claude plugin marketplace add Fanglei-Liu/paper-preflight
 ```
 
 ```bash
@@ -416,16 +416,16 @@ claude plugin install paper-preflight@paper-preflight
 ```
 
 **Codex、Gemini CLI、Copilot、Cursor 等智能体：** 安装同一个技能（也可以用
-`gh skill install amos689/paper-preflight paper-preflight`）。没有配置 MCP 服务时，它会改用命令行：
+`gh skill install Fanglei-Liu/paper-preflight paper-preflight`）。没有配置 MCP 服务时，它会改用命令行：
 
 ```bash
-npx skills add amos689/paper-preflight
+npx skills add Fanglei-Liu/paper-preflight
 ```
 
 **支持 MCP 的客户端（Codex、Cursor、VS Code 等）：** 运行 `paper-preflight mcp`（需 `mcp` 扩展）。工具都是
 只读的，并且限制在你的工作区内，配置见 [docs/mcp.md](docs/mcp.md)（英文）。
 
-**GitHub Actions：** `uses: amos689/paper-preflight@main` 在每次推送时检查论文，报告写进任务摘要页，也可以
+**GitHub Actions：** `uses: Fanglei-Liu/paper-preflight@main` 在每次推送时检查论文，报告写进任务摘要页，也可以
 生成代码扫描告警，见 [docs/github-action.md](docs/github-action.md)（英文）。
 
 **pre-commit：** 每次提交时几秒内检查引用键和缓存中的核查结果，见 [docs/pre-commit.md](docs/pre-commit.md)

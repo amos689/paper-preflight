@@ -21,7 +21,7 @@ from paper_preflight.guides import GUIDES
 from paper_preflight.rules import RULES, docs_url
 
 SARIF_SCHEMA = "https://json.schemastore.org/sarif-2.1.0.json"
-INFORMATION_URI = "https://github.com/amos689/paper-preflight"
+INFORMATION_URI = "https://github.com/Fanglei-Liu/paper-preflight"
 _LEVEL = {Severity.ERROR: "error", Severity.WARNING: "warning", Severity.INFO: "note"}
 
 

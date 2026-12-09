@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/amos689/paper-preflight/blob/main/docs/schema/check-report.schema.json",
+  "$id": "https://github.com/Fanglei-Liu/paper-preflight/blob/main/docs/schema/check-report.schema.json",
   "title": "paper-preflight check report",
   "description": "What `paper-preflight check --format json` writes (schema_version 1.0). Fields may be added; none is removed or changes meaning without a new schema_version.",
   "type": "object",

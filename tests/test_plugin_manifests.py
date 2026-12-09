@@ -90,7 +90,7 @@ def test_registry_metadata_matches_the_release() -> None:
 
     server = load(ROOT / "server.json")
     (package,) = server["packages"]
-    assert server["name"] == "io.github.amos689/paper-preflight"
+    assert server["name"] == "io.github.Fanglei-Liu/paper-preflight"
     assert 1 <= len(server["description"]) <= 100
     assert server["version"] == package["version"] == __version__
     assert package["identifier"] == "paper-preflight"
@@ -100,4 +100,4 @@ def test_registry_metadata_matches_the_release() -> None:
     assert f"paper-preflight[pdf]=={__version__}" in space.split()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert f"<!-- mcp-name: {server['name']} -->" in readme
-    assert load(ROOT / "glama.json")["maintainers"] == ["amos689"]
+    assert load(ROOT / "glama.json")["maintainers"] == ["Fanglei-Liu"]

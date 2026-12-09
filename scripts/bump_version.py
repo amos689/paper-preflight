@@ -17,7 +17,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO = "https://github.com/amos689/paper-preflight"
+REPO = "https://github.com/Fanglei-Liu/paper-preflight"
 
 
 def replace_once(path: Path, pattern: str, replacement: str) -> None:

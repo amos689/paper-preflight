@@ -17,7 +17,7 @@ attestations to every file.
    | Field | Value |
    |---|---|
    | PyPI project name | `paper-preflight` |
-   | Owner | `amos689` |
+   | Owner | `Fanglei-Liu` |
    | Repository name | `paper-preflight` |
    | Workflow name | `release.yml` |
    | Environment name | `pypi` |
@@ -39,9 +39,9 @@ attestations to every file.
 
 3. Watch the *Release* workflow, then check <https://pypi.org/project/paper-preflight/>,
    `uvx paper-preflight --version`, and the registry entry:
-   `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.amos689/paper-preflight"`.
+   `curl "https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.Fanglei-Liu/paper-preflight"`.
    The registry checks ownership through the
-   `<!-- mcp-name: io.github.amos689/paper-preflight -->` line at the top of the README, which
+   `<!-- mcp-name: io.github.Fanglei-Liu/paper-preflight -->` line at the top of the README, which
    must therefore be in the PyPI description of that very version.
 
 If the *mcp-registry* job fails (the registry down, say), re-run it from the workflow page, or

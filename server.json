@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.amos689/paper-preflight",
+  "name": "io.github.Fanglei-Liu/paper-preflight",
   "title": "paper-preflight",
   "description": "Checks every LaTeX reference against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex. No LLM.",
   "repository": {
-    "url": "https://github.com/amos689/paper-preflight",
+    "url": "https://github.com/Fanglei-Liu/paper-preflight",
     "source": "github"
   },
   "version": "1.0.0",

@@ -277,7 +277,7 @@ RULES: dict[str, Rule] = {
 }  # fmt: skip
 
 
-DOCS_URL = "https://github.com/amos689/paper-preflight"
+DOCS_URL = "https://github.com/Fanglei-Liu/paper-preflight"
 
 
 def docs_url(rule_id: str) -> str:

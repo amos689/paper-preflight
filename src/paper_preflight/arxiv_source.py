@@ -20,7 +20,7 @@ from paper_preflight import __version__
 
 EPRINT = "https://export.arxiv.org/e-print/"
 HEADERS = {
-    "User-Agent": f"paper-preflight/{__version__} (https://github.com/amos689/paper-preflight)"
+    "User-Agent": f"paper-preflight/{__version__} (https://github.com/Fanglei-Liu/paper-preflight)"
 }
 MAX_BYTES = 100_000_000  # arXiv's own limit for a submission's source is 50 MB
 _ID = re.compile(r"(?:\d{4}\.\d{4,5}|[a-z][a-z-]*(?:\.[A-Z]{2})?/\d{7})(?:v\d+)?")

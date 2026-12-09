@@ -1,4 +1,4 @@
-<!-- mcp-name: io.github.amos689/paper-preflight -->
+<!-- mcp-name: io.github.Fanglei-Liu/paper-preflight -->
 
 <div align="center">
 
@@ -7,10 +7,10 @@
 **Check every reference of a paper against real scholarly records before you submit.<br>
 No LLM guessing, no false accusations.**
 
-[![CI](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml)
+[![CI](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/paper-preflight?label=PyPI&color=2f6fb0)](https://pypi.org/project/paper-preflight/)
 [![MIT license](docs/assets/badges/license.en.svg)](LICENSE)
-[![paper-preflight MCP server on Glama](https://glama.ai/mcp/servers/amos689/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/amos689/paper-preflight)
+[![paper-preflight MCP server on Glama](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight/badges/score.svg)](https://glama.ai/mcp/servers/Fanglei-Liu/paper-preflight)
 
 [![Python 3.11 to 3.14](docs/assets/badges/python.en.svg)](pyproject.toml)
 [![Input: LaTeX, Word, Markdown and PDF](docs/assets/badges/input.en.svg)](#what-it-reads)
@@ -18,16 +18,16 @@ No LLM guessing, no false accusations.**
 [![No LLM in the verdicts](docs/assets/badges/verdicts.en.svg)](#design-principles)
 [![Read-only MCP tools](docs/assets/badges/mcp.en.svg)](docs/mcp.md)
 
-[![Tested on Windows, Linux and macOS](docs/assets/badges/platforms.en.svg)](https://github.com/amos689/paper-preflight/actions/workflows/ci.yml)
+[![Tested on Windows, Linux and macOS](docs/assets/badges/platforms.en.svg)](https://github.com/Fanglei-Liu/paper-preflight/actions/workflows/ci.yml)
 [![English and Simplified Chinese](docs/assets/badges/languages.en.svg)](README.zh-CN.md)
 
 **English** · [简体中文](README.zh-CN.md) · [Quick start](#quick-start) ·
-[User guide](docs/README.md) · [Releases](https://github.com/amos689/paper-preflight/releases) ·
-[Feedback](https://github.com/amos689/paper-preflight/issues/new/choose)
+[User guide](docs/README.md) · [Releases](https://github.com/Fanglei-Liu/paper-preflight/releases) ·
+[Feedback](https://github.com/Fanglei-Liu/paper-preflight/issues/new/choose)
 
 </div>
 
-![paper-preflight checking the demo paper: errors for an undefined citation key, a DOI that belongs to another paper, a reference no source knows, a retracted paper and a duplicate entry key; warnings for a published preprint, two entries for the same work, a wrong year and a LaTeX-escaped DOI](https://raw.githubusercontent.com/amos689/paper-preflight/main/docs/demo/demo.gif)
+![paper-preflight checking the demo paper: errors for an undefined citation key, a DOI that belongs to another paper, a reference no source knows, a retracted paper and a duplicate entry key; warnings for a published preprint, two entries for the same work, a wrong year and a LaTeX-escaped DOI](https://raw.githubusercontent.com/Fanglei-Liu/paper-preflight/main/docs/demo/demo.gif)
 
 Language models invent references, and copy-pasted BibTeX carries wrong years, wrong authors
 and dead DOIs. paper-preflight reads your paper (LaTeX, Word, Markdown, Typst, a PDF or a plain
@@ -48,7 +48,7 @@ model takes part in a verdict.
 > alarms per 100 references, against 409 real problems found ([accuracy](#how-accurate-is-it)).
 > Rule IDs, the JSON report, settings, commands and the Python API are kept through 1.x
 > ([what is stable](docs/stability.md)). False positives are the bugs we most want to hear
-> about: please [open an issue](https://github.com/amos689/paper-preflight/issues).
+> about: please [open an issue](https://github.com/Fanglei-Liu/paper-preflight/issues).
 
 ## Quick start
 
@@ -444,7 +444,7 @@ check the references before calling a paper finished, fix only what is proven wr
 invent a reference.
 
 ```bash
-claude plugin marketplace add amos689/paper-preflight
+claude plugin marketplace add Fanglei-Liu/paper-preflight
 ```
 
 ```bash
@@ -452,17 +452,17 @@ claude plugin install paper-preflight@paper-preflight
 ```
 
 **Codex, Gemini CLI, Copilot, Cursor and other agents:** install the same skill
-(`gh skill install amos689/paper-preflight paper-preflight` works too). It runs the CLI when no
+(`gh skill install Fanglei-Liu/paper-preflight paper-preflight` works too). It runs the CLI when no
 MCP server is configured:
 
 ```bash
-npx skills add amos689/paper-preflight
+npx skills add Fanglei-Liu/paper-preflight
 ```
 
 **MCP clients (Codex, Cursor, VS Code, …):** run `paper-preflight mcp` (the `mcp` extra). The
 tools are read-only and confined to your workspace; see [docs/mcp.md](docs/mcp.md).
 
-**GitHub Actions:** `uses: amos689/paper-preflight@main` checks the paper on every push, with
+**GitHub Actions:** `uses: Fanglei-Liu/paper-preflight@main` checks the paper on every push, with
 the report in the job summary and optional code-scanning alerts; see
 [docs/github-action.md](docs/github-action.md).
 

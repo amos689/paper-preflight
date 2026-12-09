@@ -694,7 +694,7 @@ skill in more agents, and citation support judged by your own agent.
   holds no API keys. `.github/workflows/space.yml` publishes it on every release once the
   `HF_SPACE` variable and `HF_TOKEN` secret are set.
 - The skill installs into Codex, Gemini CLI, GitHub Copilot, Cursor and other agents with
-  `npx skills add amos689/paper-preflight` or `gh skill install amos689/paper-preflight
+  `npx skills add Fanglei-Liu/paper-preflight` or `gh skill install Fanglei-Liu/paper-preflight
   paper-preflight`; without an MCP server, it runs the CLI. Its frontmatter now names its
   licence.
 
@@ -1054,20 +1054,20 @@ The first release.
 - A search result by the same people at the same venue in the same year binds when its title
   is one or two words off, even below the usual similarity threshold; REF012 names the words.
 
-[Unreleased]: https://github.com/amos689/paper-preflight/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/amos689/paper-preflight/compare/v0.8.0...v1.0.0
-[0.8.0]: https://github.com/amos689/paper-preflight/compare/v0.7.0...v0.8.0
-[0.7.0]: https://github.com/amos689/paper-preflight/compare/v0.6.0...v0.7.0
-[0.6.0]: https://github.com/amos689/paper-preflight/compare/v0.5.3...v0.6.0
-[0.5.3]: https://github.com/amos689/paper-preflight/compare/v0.5.2...v0.5.3
-[0.5.2]: https://github.com/amos689/paper-preflight/compare/v0.5.1...v0.5.2
-[0.5.1]: https://github.com/amos689/paper-preflight/compare/v0.5.0...v0.5.1
-[0.5.0]: https://github.com/amos689/paper-preflight/compare/v0.4.1...v0.5.0
-[0.4.1]: https://github.com/amos689/paper-preflight/compare/v0.4.0...v0.4.1
-[0.4.0]: https://github.com/amos689/paper-preflight/compare/v0.3.0...v0.4.0
-[0.3.0]: https://github.com/amos689/paper-preflight/compare/v0.2.1...v0.3.0
-[0.2.1]: https://github.com/amos689/paper-preflight/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/amos689/paper-preflight/compare/v0.1.2...v0.2.0
-[0.1.2]: https://github.com/amos689/paper-preflight/compare/v0.1.1...v0.1.2
-[0.1.1]: https://github.com/amos689/paper-preflight/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/amos689/paper-preflight/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Fanglei-Liu/paper-preflight/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.8.0...v1.0.0
+[0.8.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.7.0...v0.8.0
+[0.7.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.6.0...v0.7.0
+[0.6.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.5.3...v0.6.0
+[0.5.3]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.5.2...v0.5.3
+[0.5.2]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.5.1...v0.5.2
+[0.5.1]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.4.1...v0.5.0
+[0.4.1]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.4.0...v0.4.1
+[0.4.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.3.0...v0.4.0
+[0.3.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.2.1...v0.3.0
+[0.2.1]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.1.2...v0.2.0
+[0.1.2]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.1.1...v0.1.2
+[0.1.1]: https://github.com/Fanglei-Liu/paper-preflight/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/Fanglei-Liu/paper-preflight/releases/tag/v0.1.0
